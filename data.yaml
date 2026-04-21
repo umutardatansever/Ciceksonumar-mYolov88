@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Tulip', 'daisy', 'dandeleon', 'rose', 'sunflower']
+
+roboflow:
+  workspace: umuts-workspace-gyz29
+  project: umuts-workspace-gyz29
+  version: dataset
+  license: Private
+  url: https://app.roboflow.com/umuts-workspace-gyz29/umuts-workspace-gyz29/dataset
